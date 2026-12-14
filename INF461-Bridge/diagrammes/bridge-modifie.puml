@@ -1,0 +1,25 @@
+@startuml
+skinparam classAttributeIconSize 0
+class Client
+abstract class Forme {
+  - couleur : Couleur
+  + colorier() : String
+}
+interface Couleur {
+  + remplirCouleur() : String
+}
+class Rectangle
+class Cercle
+class Triangle
+class Rouge
+class Bleu
+class Vert
+Client --> Forme
+Forme o--> Couleur : pont
+Forme <|-- Rectangle
+Forme <|-- Cercle
+Forme <|-- Triangle
+Couleur <|.. Rouge
+Couleur <|.. Bleu
+Couleur <|.. Vert
+@enduml
